@@ -1,0 +1,10 @@
+@"
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.venv/
+venv/
+Jarvis_Demo_Virtual_Env/
+.pytest_cache/
+"@ | Out-File -Encoding utf8 .gitignore
