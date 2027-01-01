@@ -8,3 +8,5 @@ venv/
 Jarvis_Demo_Virtual_Env/
 .pytest_cache/
 "@ | Out-File -Encoding utf8 .gitignore
+logs/
+*.log
